@@ -11,11 +11,11 @@ export const Navbar = () => {
   const toggleMenu = () => setMenuOpen(!menuOpen);
 
   return (
-    <nav className="bg-primary text-white p-5 flex flex-col lg:flex-row lg:items-center lg:justify-between shadow-md">
+    <nav className="bg-primary text-white p-2 flex flex-col lg:flex-row lg:items-center lg:justify-between shadow-md">
       <div className="flex items-center justify-between">
         <Link to="/">
           <div>
-            <img src={Logo} alt="Logo" className="h-16 w-20" />
+            <img src={Logo} alt="Logo" className="h-20 w-24" />
           </div>
         </Link>
         <div className="lg:hidden" onClick={toggleMenu}>

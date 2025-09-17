@@ -2,10 +2,10 @@ import { Phone, Mail, MapPin, Clock, Star } from "lucide-react";
 
 export const ContactDetails = () => {
   return (
-    <div className="bg-white shadow-lg rounded-2xl p-8 space-y-6">
+    <div className="bg-white shadow-lg rounded-2xl p-8 space-y-6 text-primary" >
       <h3 className="text-2xl font-bold text-primary">ClearFlow Plumbing</h3>
 
-      <div className="flex items-start space-x-3">
+      <div className="flex items-start space-x-3 ">
         <MapPin className="text-CTA w-6 h-6" />
         <p>123 Main Street, Cape Town, South Africa</p>
       </div>
