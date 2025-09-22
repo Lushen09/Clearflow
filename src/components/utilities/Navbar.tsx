@@ -38,9 +38,9 @@ export const Navbar = () => {
           </button>
           {aboutOpen && (
             <div className="absolute left-0 mt-2 w-40 bg-white text-black rounded-lg shadow-lg p-2 z-50">
-              <a href="#about" className="block px-3 py-2 hover:bg-gray-100">
+              <Link to="/story" className="block px-3 py-2 hover:bg-gray-100">
                 Our Story
-              </a>
+              </Link>
               <a href="#team" className="block px-3 py-2 hover:bg-gray-100">
                 Meet the Team
               </a>
