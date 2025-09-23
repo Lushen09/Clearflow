@@ -41,9 +41,9 @@ export const Navbar = () => {
               <Link to="/story" className="block px-3 py-2 hover:bg-gray-100">
                 Our Story
               </Link>
-              <a href="#team" className="block px-3 py-2 hover:bg-gray-100">
+              <Link to="/meet" className="block px-3 py-2 hover:bg-gray-100">
                 Meet the Team
-              </a>
+              </Link>
               <a href="#careers" className="block px-3 py-2 hover:bg-gray-100">
                 Careers
               </a>
@@ -60,21 +60,21 @@ export const Navbar = () => {
           </button>
           {servicesOpen && (
             <div className="absolute left-0 mt-2 w-44 bg-white text-black rounded-lg shadow-lg p-2 z-50">
-              <a href="#leaks" className="block px-3 py-2 hover:bg-gray-100">
+              <Link to="/services/leak-repair" className="block px-3 py-2 hover:bg-gray-100">
                 Leak Repairs
-              </a>
-              <a href="#toilets" className="block px-3 py-2 hover:bg-gray-100">
+              </Link>
+              <Link to="/services/toilets-drains" className="block px-3 py-2 hover:bg-gray-100">
                 Toilets & Drains
-              </a>
-              <a href="#geyser" className="block px-3 py-2 hover:bg-gray-100">
+              </Link>
+              <Link to="/services/geyser-service" className="block px-3 py-2 hover:bg-gray-100">
                 Geyser Services
-              </a>
-              <a
-                href="#emergency"
+              </Link>
+              <Link
+                to="/services/emergency-plumbing"
                 className="block px-3 py-2 hover:bg-gray-100"
               >
                 Emergency Plumbing
-              </a>
+              </Link>
             </div>
           )}
         </div>

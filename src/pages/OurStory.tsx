@@ -1,11 +1,14 @@
 import { Wrench, Droplets, Clock, ThumbsUp } from "lucide-react";
 import { Navbar } from "../components/utilities/Navbar";
 import { Footer } from "../components/utilities/Footer";
+import PlumberClient from "../assets/plumber-client.jpg";
+import PlumberAbout from "../assets/plumber-about.jpg";
+import { Link } from "react-router-dom";
 
 export const OurStoryPage = () => {
   return (
     <>
-    <Navbar />
+      <Navbar />
       <section className="bg-gray-50">
         {/* Hero Section */}
         <div className="bg-primary text-white py-20 text-center">
@@ -21,7 +24,7 @@ export const OurStoryPage = () => {
         <div className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
           <div>
             <img
-              src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=60"
+              src={PlumberAbout}
               alt="Plumber at work"
               className="rounded-2xl shadow-lg"
             />
@@ -58,28 +61,28 @@ export const OurStoryPage = () => {
             <div className="grid md:grid-cols-4 gap-8 mt-12">
               <div className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
                 <Droplets className="w-10 h-10 text-CTA mx-auto" />
-                <h3 className="mt-4 font-semibold text-lg">Reliability</h3>
+                <h3 className="mt-4 font-semibold text-primary text-lg">Reliability</h3>
                 <p className="text-gray-600 mt-2 text-sm">
                   We show up when we say we will and get the job done right.
                 </p>
               </div>
               <div className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
                 <Wrench className="w-10 h-10 text-CTA mx-auto" />
-                <h3 className="mt-4 font-semibold text-lg">Expertise</h3>
+                <h3 className="mt-4 font-semibold text-primary text-lg">Expertise</h3>
                 <p className="text-gray-600 mt-2 text-sm">
                   Years of hands-on experience ensure every repair is solid.
                 </p>
               </div>
               <div className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
                 <Clock className="w-10 h-10 text-CTA mx-auto" />
-                <h3 className="mt-4 font-semibold text-lg">24/7 Support</h3>
+                <h3 className="mt-4 font-semibold text-primary text-lg">24/7 Support</h3>
                 <p className="text-gray-600 mt-2 text-sm">
                   Plumbing problems don’t wait — and neither do we.
                 </p>
               </div>
               <div className="bg-gray-50 p-6 rounded-xl shadow hover:shadow-lg transition">
                 <ThumbsUp className="w-10 h-10 text-CTA mx-auto" />
-                <h3 className="mt-4 font-semibold text-lg">Customer First</h3>
+                <h3 className="mt-4 font-semibold text-primary text-lg">Customer First</h3>
                 <p className="text-gray-600 mt-2 text-sm">
                   We treat your home or business like it’s our own.
                 </p>
@@ -102,10 +105,16 @@ export const OurStoryPage = () => {
               We’re proud to be a local business serving local families and
               businesses, building long-term relationships built on trust.
             </p>
+            <Link
+              to="/meet"
+              className="mt-6 inline-block bg-CTA text-primary font-semibold px-6 py-2 rounded-full shadow hover:scale-105 transition"
+            >
+              Meet Team
+            </Link>
           </div>
           <div>
             <img
-              src="https://images.unsplash.com/photo-1597003126301-7a9d94d9f3fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=60"
+              src={PlumberClient}
               alt="ClearFlow Team"
               className="rounded-2xl shadow-lg"
             />

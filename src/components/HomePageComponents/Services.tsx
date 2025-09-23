@@ -2,89 +2,6 @@
 // //1. Add images
 // //2. Make clickabe and point to specific service component/page
 
-// import { Droplets, Wrench, Flame, AlertTriangle } from "lucide-react";
-
-// export const Services = () => {
-//   return (
-//     <section id="services" className="py-16 bg-white">
-//       <div className="max-w-6xl mx-auto px-6 text-center">
-//         {/* Heading */}
-//         <h2 className="text-3xl md:text-4xl font-bold text-primary">
-//           Our <span className="text-CTA">Plumbing Services</span>
-//         </h2>
-//         <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-//           From routine maintenance to plumbing emergencies, ClearFlow has you
-//           covered. Explore our most requested services below.
-//         </p>
-
-//         {/* Grid */}
-//         <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-//           {/* Service 1 */}
-//           <div className="bg-gray-50 shadow-md rounded-2xl p-6 hover:shadow-xl transition">
-//             <div className="flex justify-center mb-4">
-//               <Droplets className="text-CTA" size={40} />
-//             </div>
-//             <h3 className="text-xl font-semibold text-primary">Leak Repairs</h3>
-//             <p className="mt-2 text-gray-600 text-sm">
-//               Quick detection and repair for burst pipes, dripping taps, and
-//               hidden water leaks.
-//             </p>
-//           </div>
-
-//           {/* Service 2 */}
-//           <div className="bg-gray-50 shadow-md rounded-2xl p-6 hover:shadow-xl transition">
-//             <div className="flex justify-center mb-4">
-//               <Wrench className="text-CTA" size={40} />
-//             </div>
-//             <h3 className="text-xl font-semibold text-primary">
-//               Toilets & Drains
-//             </h3>
-//             <p className="mt-2 text-gray-600 text-sm">
-//               Blocked drains, running toilets, and slow sinks fixed with
-//               professional tools and expertise.
-//             </p>
-//           </div>
-
-//           {/* Service 3 */}
-//           <div className="bg-gray-50 shadow-md rounded-2xl p-6 hover:shadow-xl transition">
-//             <div className="flex justify-center mb-4">
-//               <Flame className="text-CTA" size={40} />
-//             </div>
-//             <h3 className="text-xl font-semibold text-primary">Geyser Service</h3>
-//             <p className="mt-2 text-gray-600 text-sm">
-//               Installation, repair, and maintenance for hot water systems and
-//               geysers of all types.
-//             </p>
-//           </div>
-
-//           {/* Service 4 */}
-//           <div className="bg-gray-50 shadow-md rounded-2xl p-6 hover:shadow-xl transition">
-//             <div className="flex justify-center mb-4">
-//               <AlertTriangle className="text-CTA" size={40} />
-//             </div>
-//             <h3 className="text-xl font-semibold text-primary">
-//               Emergency Plumbing
-//             </h3>
-//             <p className="mt-2 text-gray-600 text-sm">
-//               Rapid response for burst pipes, flooding, or urgent plumbing
-//               issues — available 24/7.
-//             </p>
-//           </div>
-//         </div>
-
-//         {/* CTA */}
-//         <div className="mt-12">
-//           <a
-//             href="#contact"
-//             className="bg-CTA text-primary font-semibold px-8 py-3 rounded-full shadow-lg hover:scale-105 transition"
-//           >
-//             Book a Service
-//           </a>
-//         </div>
-//       </div>
-//     </section>
-//   );
-// };
 import { Droplets, Wrench, Flame, AlertTriangle } from "lucide-react";
 import RepairLeak from "../../assets/repair-leak.jpg";
 import RepairToilet from "../../assets/repair-toilet.jpg";
@@ -95,7 +12,7 @@ import { Link } from "react-router-dom";
 export const Services = () => {
   const services = [
     {
-      id: "leak-repairs",
+      id: "/services/leak-repair",
       title: "Leak Repairs",
       description:
         "Quick detection and repair for burst pipes, dripping taps, and hidden water leaks.",
@@ -103,7 +20,7 @@ export const Services = () => {
       image: RepairLeak,
     },
     {
-      id: "toilets-drains",
+      id: "/services/toilets-drains",
       title: "Toilets & Drains",
       description:
         "Blocked drains, running toilets, and slow sinks fixed with professional tools and expertise.",
@@ -111,7 +28,7 @@ export const Services = () => {
       image: RepairToilet,
     },
     {
-      id: "geyser-service",
+      id: "/services/geyser-service",
       title: "Geyser Service",
       description:
         "Installation, repair, and maintenance for hot water systems and geysers of all types.",
@@ -119,7 +36,7 @@ export const Services = () => {
       image: RepairGeyser,
     },
     {
-      id: "emergency-plumbing",
+      id: "/services/emergency-plumbing",
       title: "Emergency Plumbing",
       description:
         "Rapid response for burst pipes, flooding, or urgent plumbing issues — available 24/7.",
@@ -169,12 +86,12 @@ export const Services = () => {
                   </h3>
                 </div>
                 <p className="mt-4 text-gray-600">{service.description}</p>
-                <a
-                  href={`#${service.id}`}
+                <Link
+                  to={`#${service.id}`}
                   className="mt-6 inline-block bg-CTA text-primary font-semibold px-6 py-2 rounded-full shadow hover:scale-105 transition"
                 >
                   Learn More
-                </a>
+                </Link>
               </div>
             </div>
           ))}
