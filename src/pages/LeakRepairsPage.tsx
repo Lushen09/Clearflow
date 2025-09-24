@@ -2,6 +2,7 @@ import { Droplets } from "lucide-react";
 import { CTABanner } from "../components/utilities/CTABanner";
 import { Navbar } from "../components/utilities/Navbar";
 import { Footer } from "../components/utilities/Footer";
+import PlumberLeak from "../assets/plumber-leak.jpg";
 
 export const LeakRepairsPage = () => {
   return (
@@ -23,7 +24,7 @@ export const LeakRepairsPage = () => {
         <div className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
           <div>
             <img
-              src="https://images.unsplash.com/photo-1568598035424-7070bfc8d7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=60"
+              src={PlumberLeak}
               alt="Leak repair service"
               className="rounded-2xl shadow-lg"
             />

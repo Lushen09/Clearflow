@@ -2,6 +2,7 @@ import { Wrench } from "lucide-react";
 import { CTABanner } from "../components/utilities/CTABanner";
 import { Navbar } from "../components/utilities/Navbar";
 import { Footer } from "../components/utilities/Footer";
+import PlumberToilet from "../assets/plumber-toilet.jpg";
 
 export const ToiletDrainsPage = () => {
   return (
@@ -25,7 +26,7 @@ export const ToiletDrainsPage = () => {
         <div className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
           <div>
             <img
-              src="https://images.unsplash.com/photo-1604328698692-c7b87a45048f?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=60"
+              src={PlumberToilet}
               alt="Drain services"
               className="rounded-2xl shadow-lg"
             />

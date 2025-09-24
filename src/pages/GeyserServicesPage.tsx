@@ -2,6 +2,7 @@ import { Flame } from "lucide-react";
 import { CTABanner } from "../components/utilities/CTABanner";
 import { Navbar } from "../components/utilities/Navbar";
 import { Footer } from "../components/utilities/Footer";
+import PlumberGeyser from "../assets/plumber-geyser.jpg";
 
 export const GeyserServicesPage = () => {
   return (
@@ -25,7 +26,7 @@ export const GeyserServicesPage = () => {
         <div className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
           <div>
             <img
-              src="https://images.unsplash.com/photo-1581091870634-1a7f1f1423cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=60"
+              src={PlumberGeyser}
               alt="Geyser service"
               className="rounded-2xl shadow-lg"
             />

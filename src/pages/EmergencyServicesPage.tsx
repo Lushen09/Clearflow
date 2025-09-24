@@ -2,6 +2,7 @@ import { AlertTriangle } from "lucide-react";
 import { CTABanner } from "../components/utilities/CTABanner";
 import { Navbar } from "../components/utilities/Navbar";
 import { Footer } from "../components/utilities/Footer";
+import PlumberEmergency from "../assets/plumber-emergency.jpg";
 
 export const EmergencyServicesPage = () => {
   return (
@@ -22,7 +23,7 @@ export const EmergencyServicesPage = () => {
       <div className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
         <div>
           <img
-            src="https://images.unsplash.com/photo-1607083204780-59573f5f39a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=60"
+            src={PlumberEmergency}
             alt="Emergency plumbing"
             className="rounded-2xl shadow-lg"
           />
